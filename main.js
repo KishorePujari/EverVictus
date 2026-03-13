@@ -556,48 +556,38 @@ if (leadForm) {
   bindPickerOpen(dateInput);
   bindPickerOpen(timeInput);
 
-  leadForm.addEventListener("submit", async (event) => {
+  leadForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
     if (leadFormStatus) {
-      leadFormStatus.textContent = "Submitting...";
+      leadFormStatus.textContent = "Opening your email app...";
     }
 
     const formData = new FormData(leadForm);
     const payload = Object.fromEntries(formData.entries());
 
-    try {
-      const response = await fetch("/api/lead", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload)
-      });
+    const body = [
+      `Name: ${payload.name || ""}`,
+      `Email: ${payload.email || ""}`,
+      `Phone: ${payload.phone || ""}`,
+      `Organization: ${payload.organization || ""}`,
+      `Organization Type: ${payload.audience_type || ""}`,
+      `Interested In: ${payload.interest || ""}`,
+      `Preferred Contact Date: ${payload.preferred_contact_date || ""}`,
+      `Preferred Contact Time: ${payload.preferred_contact_time || ""}`,
+      `Timezone: ${payload.timezone || ""}`,
+      `Preferred Mode: ${payload.preferred_mode || ""}`,
+      "",
+      "Requirement:",
+      payload.message || ""
+    ].join("\n");
 
-      const contentType = response.headers.get("content-type") || "";
-      let data = null;
-      if (contentType.includes("application/json")) {
-        data = await response.json();
-      } else {
-        const text = await response.text();
-        throw new Error(
-          response.status === 404 || text.includes("<!DOCTYPE")
-            ? "Lead API not reachable. Start with: npm install && npm start"
-            : "Unexpected server response while submitting form."
-        );
-      }
+    const subject = encodeURIComponent("New Sales Inquiry - EverVictus");
+    const encodedBody = encodeURIComponent(body);
+    window.location.href = `mailto:hello@evervictus.com?subject=${subject}&body=${encodedBody}`;
 
-      if (!response.ok || !data?.ok) {
-        throw new Error(data?.message || "Submission failed");
-      }
-
-      if (leadFormStatus) {
-        leadFormStatus.textContent = data?.message || "Submitted successfully.";
-      }
-      leadForm.reset();
-    } catch (error) {
-      if (leadFormStatus) {
-        leadFormStatus.textContent = error.message || "Failed to submit request.";
-      }
+    if (leadFormStatus) {
+      leadFormStatus.textContent = "If email app did not open, use the Email Us button below.";
     }
   });
 }
@@ -607,30 +597,3 @@ window.addEventListener("load", () => {
   updateSectionCenters();
   setTimeout(() => loader && loader.classList.add("hidden"), 650);
 });
-
-try {
-  const sidKey = "ev_session_id";
-  const sentKey = `ev_visit_sent_${window.location.pathname}`;
-  let sessionId = sessionStorage.getItem(sidKey);
-  if (!sessionId) {
-    sessionId =
-      typeof crypto !== "undefined" && crypto.randomUUID
-        ? crypto.randomUUID()
-        : `${Date.now()}-${Math.random().toString(16).slice(2)}`;
-    sessionStorage.setItem(sidKey, sessionId);
-  }
-
-  if (!sessionStorage.getItem(sentKey)) {
-    fetch("/api/visit", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        sessionId,
-        path: window.location.pathname
-      })
-    }).catch(() => {});
-    sessionStorage.setItem(sentKey, "1");
-  }
-} catch {
-  // Ignore visit tracking errors in restricted browsing contexts.
-}
