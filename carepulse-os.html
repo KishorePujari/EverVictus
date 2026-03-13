@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CarePulse OS | EverVictus</title>
+    <meta
+      name="description"
+      content="CarePulse OS is a complete clinic operations solution by EverVictus."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #060a12;
+        --bg2: #132a47;
+        --ink: #eef7ff;
+        --muted: #adc1d7;
+        --line: rgba(139, 204, 255, 0.32);
+        --c1: #65d8ff;
+        --c2: #79ffcb;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Manrope", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at 15% 0%, #1a345b 0%, var(--bg) 56%),
+          linear-gradient(150deg, #0d182b 0%, var(--bg2) 42%, #06080f 100%);
+      }
+      .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+      header { padding: 1.2rem 0; display: flex; justify-content: space-between; align-items: center; }
+      .brand { font-family: "Syne", sans-serif; letter-spacing: 0.05em; font-size: 1.15rem; text-decoration: none; color: #d9ecff; }
+      a { color: #d9ecff; text-decoration: none; }
+      .hero { padding: 3rem 0 2.4rem; }
+      .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; color: var(--c2); font-size: 0.72rem; margin: 0 0 1rem; font-weight: 700; }
+      h1, h2, h3 { font-family: "Syne", sans-serif; }
+      h1 { margin: 0; line-height: 0.95; font-size: clamp(2rem, 6vw, 4.8rem); }
+      h1 span { color: transparent; background: linear-gradient(115deg, var(--c1), var(--c2)); -webkit-background-clip: text; background-clip: text; }
+      .sub { margin-top: 1rem; color: var(--muted); max-width: 720px; line-height: 1.7; }
+      .grid { display: grid; grid-template-columns: repeat(3, minmax(220px, 1fr)); gap: 1rem; margin: 2rem 0 3rem; }
+      .card { border: 1px solid var(--line); border-radius: 20px; padding: 1.1rem; background: rgba(9, 16, 30, 0.66); }
+      .card p { margin: 0.5rem 0 0; color: var(--muted); line-height: 1.6; }
+      .metrics { display: grid; grid-template-columns: repeat(3, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 3rem; }
+      .metric { border: 1px solid rgba(121, 255, 203, 0.36); border-radius: 18px; background: rgba(8, 15, 30, 0.62); padding: 1rem; }
+      .metric b { font-family: "Syne", sans-serif; color: var(--c2); font-size: 2rem; }
+      .cta { text-align: center; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(130deg, rgba(17, 35, 62, 0.9), rgba(7, 12, 26, 0.9)); padding: 2.2rem 1rem; margin-bottom: 3rem; }
+      .btn { display: inline-block; margin-top: 1rem; border-radius: 999px; padding: 0.7rem 1.1rem; font-family: "Syne", sans-serif; font-weight: 700; background: linear-gradient(130deg, var(--c1), var(--c2)); color: #07151d; }
+      @media (max-width: 960px) { .grid, .metrics { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="index.html">EverVictus</a>
+        <a href="index.html#products">Back to Products</a>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">Healthcare Product</p>
+        <h1>CarePulse <span>OS</span></h1>
+        <p class="sub">
+          CarePulse OS is a full clinic operations platform covering appointments,
+          patient records, prescriptions, billing, reminders, and staff workflows.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card"><h3>Appointment Desk</h3><p>Smart booking, queue planning, doctor slots, and cancellation management.</p></article>
+        <article class="card"><h3>Patient Records</h3><p>Secure EMR-lite records with visit history, reports, and treatment notes.</p></article>
+        <article class="card"><h3>E-Prescription Flow</h3><p>Digital prescriptions, medicine schedules, and pharmacy coordination.</p></article>
+        <article class="card"><h3>Billing & Insurance</h3><p>Consultation billing, package billing, and claim-ready transaction logs.</p></article>
+        <article class="card"><h3>Follow-Up Automation</h3><p>AI reminders for revisit cycles, test reports, and treatment adherence.</p></article>
+        <article class="card"><h3>Clinic Performance</h3><p>Doctor utilization, patient wait time, and operational health dashboards.</p></article>
+      </section>
+
+      <section class="metrics">
+        <article class="metric"><b>31%</b><p>fewer missed appointments</p></article>
+        <article class="metric"><b>2.8x</b><p>faster front-desk processing</p></article>
+        <article class="metric"><b>24/7</b><p>patient communication support</p></article>
+      </section>
+
+      <section class="cta">
+        <h2>Want a reliable digital system for your clinic?</h2>
+        <p class="sub">Book a CarePulse OS walkthrough with EverVictus.</p>
+        <a class="btn" href="index.html#contact">Schedule Demo</a>
+      </section>
+    </div>
+  </body>
+</html>

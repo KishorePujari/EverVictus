@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gurukul Genius | EverVictus</title>
+    <meta
+      name="description"
+      content="Gurukul Genius is the complete school operating system by EverVictus."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #070a13;
+        --bg2: #101f38;
+        --ink: #edf6ff;
+        --muted: #a6bfd8;
+        --line: rgba(132, 206, 255, 0.32);
+        --c1: #5fd8ff;
+        --c2: #6fffd8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Manrope", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at 20% 0%, #1b3360 0%, var(--bg) 54%),
+          linear-gradient(155deg, #0c1425 0%, var(--bg2) 40%, #05070f 100%);
+      }
+
+      .wrap {
+        width: min(1120px, 92vw);
+        margin: 0 auto;
+      }
+
+      header {
+        padding: 1.2rem 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      a {
+        color: #d9ecff;
+        text-decoration: none;
+      }
+
+      .brand {
+        font-family: "Syne", sans-serif;
+        letter-spacing: 0.05em;
+        font-size: 1.15rem;
+      }
+
+      .hero {
+        padding: 3rem 0 2.4rem;
+      }
+
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: var(--c2);
+        font-size: 0.72rem;
+        margin: 0 0 1rem;
+        font-weight: 700;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Syne", sans-serif;
+      }
+
+      h1 {
+        margin: 0;
+        line-height: 0.95;
+        font-size: clamp(2rem, 6vw, 4.8rem);
+      }
+
+      h1 span {
+        color: transparent;
+        background: linear-gradient(115deg, var(--c1), var(--c2));
+        -webkit-background-clip: text;
+        background-clip: text;
+      }
+
+      .sub {
+        margin-top: 1rem;
+        color: var(--muted);
+        max-width: 720px;
+        line-height: 1.7;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(220px, 1fr));
+        gap: 1rem;
+        margin: 2rem 0 3rem;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 1.1rem;
+        background: rgba(10, 17, 33, 0.66);
+      }
+
+      .card p {
+        margin: 0.5rem 0 0;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(180px, 1fr));
+        gap: 1rem;
+        margin-bottom: 3rem;
+      }
+
+      .metric {
+        border: 1px solid rgba(111, 255, 216, 0.34);
+        border-radius: 18px;
+        background: rgba(8, 15, 30, 0.62);
+        padding: 1rem;
+      }
+
+      .metric b {
+        font-family: "Syne", sans-serif;
+        color: var(--c2);
+        font-size: 2rem;
+      }
+
+      .cta {
+        text-align: center;
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        background: linear-gradient(130deg, rgba(18, 36, 64, 0.9), rgba(7, 12, 26, 0.9));
+        padding: 2.2rem 1rem;
+        margin-bottom: 3rem;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 1rem;
+        border-radius: 999px;
+        padding: 0.7rem 1.1rem;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        background: linear-gradient(130deg, var(--c1), var(--c2));
+        color: #07151d;
+      }
+
+      @media (max-width: 960px) {
+        .grid,
+        .metrics {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="index.html">EverVictus</a>
+        <a href="index.html#products">Back to Products</a>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">Education Product</p>
+        <h1>Gurukul <span>Genius</span></h1>
+        <p class="sub">
+          Gurukul Genius is a complete school operating system covering admissions,
+          academics, operations, communication, and finance in one secure cloud platform.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h3>Admissions & Enrollment</h3>
+          <p>Online admission forms, document management, merit workflows, and onboarding automation.</p>
+        </article>
+        <article class="card">
+          <h3>Academic Operations</h3>
+          <p>Timetables, attendance, exams, report cards, homework tracking, and performance analytics.</p>
+        </article>
+        <article class="card">
+          <h3>Parent & Teacher Hub</h3>
+          <p>Unified communication, circulars, notifications, approvals, and parent engagement tools.</p>
+        </article>
+        <article class="card">
+          <h3>Fee & Finance</h3>
+          <p>Fee plans, online collection, dues management, receipts, and accounting-friendly exports.</p>
+        </article>
+        <article class="card">
+          <h3>Transport & Safety</h3>
+          <p>Route management, pickup/drop updates, student safety logs, and incident tracking.</p>
+        </article>
+        <article class="card">
+          <h3>AI School Insights</h3>
+          <p>Predict attendance drops, highlight at-risk students, and surface actionable principal dashboards.</p>
+        </article>
+      </section>
+
+      <section class="metrics">
+        <article class="metric">
+          <b>360deg</b>
+          <p>view of school operations</p>
+        </article>
+        <article class="metric">
+          <b>70%</b>
+          <p>less manual admin work</p>
+        </article>
+        <article class="metric">
+          <b>24/7</b>
+          <p>digital access for staff and parents</p>
+        </article>
+      </section>
+
+      <section class="cta">
+        <h2>Ready to modernize your school operations?</h2>
+        <p class="sub">Book a Gurukul Genius walkthrough with EverVictus experts.</p>
+        <a class="btn" href="index.html#contact">Schedule Demo</a>
+      </section>
+    </div>
+  </body>
+</html>

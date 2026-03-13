@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EasyBiz OS | EverVictus</title>
+    <meta
+      name="description"
+      content="EasyBiz OS is the complete operations platform for stores and businesses by EverVictus."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #060910;
+        --bg2: #172b4a;
+        --ink: #eff6ff;
+        --muted: #adc2d9;
+        --line: rgba(138, 203, 255, 0.3);
+        --c1: #61d8ff;
+        --c2: #76ffd1;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Manrope", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at 15% 0%, #1a325a 0%, var(--bg) 56%),
+          linear-gradient(150deg, #0c1628 0%, var(--bg2) 42%, #06080f 100%);
+      }
+      .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+      header { padding: 1.2rem 0; display: flex; justify-content: space-between; align-items: center; }
+      .brand { font-family: "Syne", sans-serif; letter-spacing: 0.05em; font-size: 1.15rem; text-decoration: none; color: #d9ecff; }
+      a { color: #d9ecff; text-decoration: none; }
+      .hero { padding: 3rem 0 2.4rem; }
+      .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; color: var(--c2); font-size: 0.72rem; margin: 0 0 1rem; font-weight: 700; }
+      h1, h2, h3 { font-family: "Syne", sans-serif; }
+      h1 { margin: 0; line-height: 0.95; font-size: clamp(2rem, 6vw, 4.8rem); }
+      h1 span { color: transparent; background: linear-gradient(115deg, var(--c1), var(--c2)); -webkit-background-clip: text; background-clip: text; }
+      .sub { margin-top: 1rem; color: var(--muted); max-width: 720px; line-height: 1.7; }
+      .grid { display: grid; grid-template-columns: repeat(3, minmax(220px, 1fr)); gap: 1rem; margin: 2rem 0 3rem; }
+      .card { border: 1px solid var(--line); border-radius: 20px; padding: 1.1rem; background: rgba(9, 16, 30, 0.66); }
+      .card p { margin: 0.5rem 0 0; color: var(--muted); line-height: 1.6; }
+      .metrics { display: grid; grid-template-columns: repeat(3, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 3rem; }
+      .metric { border: 1px solid rgba(118, 255, 209, 0.34); border-radius: 18px; background: rgba(8, 15, 30, 0.62); padding: 1rem; }
+      .metric b { font-family: "Syne", sans-serif; color: var(--c2); font-size: 2rem; }
+      .cta { text-align: center; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(130deg, rgba(17, 35, 62, 0.9), rgba(7, 12, 26, 0.9)); padding: 2.2rem 1rem; margin-bottom: 3rem; }
+      .btn { display: inline-block; margin-top: 1rem; border-radius: 999px; padding: 0.7rem 1.1rem; font-family: "Syne", sans-serif; font-weight: 700; background: linear-gradient(130deg, var(--c1), var(--c2)); color: #07151d; }
+      @media (max-width: 960px) { .grid, .metrics { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="index.html">EverVictus</a>
+        <a href="index.html#products">Back to Products</a>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">Business Product</p>
+        <h1>EasyBiz <span>OS</span></h1>
+        <p class="sub">
+          EasyBiz OS is a complete operating solution for any business, from local hardware stores
+          to multi-branch retail chains, with billing, stock, CRM, and insights in one system.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card"><h3>Billing & POS</h3><p>Fast invoicing, tax-ready bills, returns, and payment reconciliation.</p></article>
+        <article class="card"><h3>Inventory Mastery</h3><p>Track stock, reorder intelligently, manage dead stock, and reduce leakage.</p></article>
+        <article class="card"><h3>Customer CRM</h3><p>Loyalty, reminders, and customer history to improve repeat purchases.</p></article>
+        <article class="card"><h3>Vendor & Purchase</h3><p>Purchase planning, GRN workflow, supplier dues, and margin tracking.</p></article>
+        <article class="card"><h3>Multi-Store Control</h3><p>Centralized visibility across branches with role-based approvals.</p></article>
+        <article class="card"><h3>AI Business Insights</h3><p>Demand forecasting, best-seller trends, and profitability recommendations.</p></article>
+      </section>
+
+      <section class="metrics">
+        <article class="metric"><b>97%</b><p>stock accuracy in active stores</p></article>
+        <article class="metric"><b>3x</b><p>faster billing operations</p></article>
+        <article class="metric"><b>40%</b><p>reduction in stock-outs</p></article>
+      </section>
+
+      <section class="cta">
+        <h2>Ready to run your business on one powerful platform?</h2>
+        <p class="sub">Book an EasyBiz OS walkthrough with the EverVictus team.</p>
+        <a class="btn" href="index.html#contact">Schedule Demo</a>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<svg width="1080" height="280" viewBox="0 0 1080 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="36" y1="16" x2="210" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D9ECFF"/>
+      <stop offset="1" stop-color="#7FAEDB"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="28" y1="8" x2="224" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C5D95"/>
+      <stop offset="1" stop-color="#183B63"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(14 22)">
+    <path d="M108 8L202 176L14 176L108 8Z" fill="url(#g2)"/>
+    <path d="M108 34L178 156L38 156L108 34Z" fill="#0F2D4C"/>
+    <path d="M48 58L168 58L150 88L66 88L48 58Z" fill="url(#g1)"/>
+    <path d="M70 98L146 98L108 152L70 98Z" fill="url(#g1)"/>
+    <path d="M176 58L144 112L122 112L154 58H176Z" fill="url(#g1)"/>
+  </g>
+
+  <g fill="#EAF4FF" font-family="'Syne', 'Manrope', Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="6">
+    <text x="266" y="167">EVERVICTUS</text>
+  </g>
+</svg>
